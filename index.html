@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login</title>
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+
+<body>
+    <div class="container">
+        <h1>Área de Login</h1>
+
+        <p id="resultado"></p>
+
+        <form id="ocultaFormulario" class="login-form" onsubmit="event.preventDefault();">
+            <label>Email</label>
+            <input type="email" placeholder="Digite seu email" id="email" required>
+
+            <label>Senha</label>
+            <input type="password" placeholder="Digite sua senha" id="senha" required>
+
+            <button type="submit">Entrar</button>
+            <a href="forgotPassword.html" class="link">Esqueceu a senha?</a>
+        </form>
+    </div>
+    <script src="./js/script.js"></script>
+</body>
+
+</html>
